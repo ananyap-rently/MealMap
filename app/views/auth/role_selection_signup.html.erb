@@ -1,0 +1,35 @@
+<div class="role-selection-container">
+  <h1>Sign Up to MealMap</h1>
+  <p class="subtitle">Choose your account type to get started</p>
+
+  <div class="role-cards">
+    <div class="role-card">
+      <div class="role-icon">👤</div>
+      <h2>User Account</h2>
+      <p>Perfect for home cooks who want to save recipes and plan meals</p>
+      <ul class="role-features">
+        <li>Save unlimited recipes</li>
+        <li>Create meal plans</li>
+        <li>Generate shopping lists</li>
+        <li>Access from any device</li>
+      </ul>
+      <%= link_to "Sign Up as User", new_user_registration_path(role: 'user'), class: "btn btn-primary" %>
+    </div>
+
+    <div class="role-card featured">
+      <div class="badge">Recommended</div>
+      <div class="role-icon">👨‍💼</div>
+      <h2>Admin Account</h2>
+      <p>For administrators who need full control and management access</p>
+      <ul class="role-features">
+        <li>All User features</li>
+        <li>Manage all users</li>
+        <li>Access admin dashboard</li>
+        <li>Moderate content</li>
+      </ul>
+      <%= link_to "Sign Up as Admin", new_user_registration_path(role: 'admin'), class: "btn btn-admin" %>
+    </div>
+  </div>
+
+  <p class="login-link">Already have an account? <%= link_to "Login here", role_selection_login_path %></p>
+</div>

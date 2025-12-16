@@ -1,0 +1,22 @@
+<div class="role-selection-container">
+  <h1>Welcome Back to MealMap</h1>
+  <p class="subtitle">Select your account type to login</p>
+
+  <div class="role-cards">
+    <div class="role-card">
+      <div class="role-icon">👤</div>
+      <h2>User Login</h2>
+      <p>Login to access your recipes and meal plans</p>
+      <%= link_to "Login as User", new_user_session_path(role: 'user'), class: "btn btn-primary" %>
+    </div>
+
+    <div class="role-card">
+      <div class="role-icon">👨‍💼</div>
+      <h2>Admin Login</h2>
+      <p>Login to access the admin dashboard and management tools</p>
+      <%= link_to "Login as Admin", new_user_session_path(role: 'admin'), class: "btn btn-admin" %>
+    </div>
+  </div>
+
+  <p class="login-link">Don't have an account? <%= link_to "Sign up here", role_selection_signup_path %></p>
+</div>
