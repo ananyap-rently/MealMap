@@ -1,0 +1,10 @@
+<h1><%= @profile.username %>'s Profile</h1>
+
+<p>
+  <strong>Bio:</strong><br>
+  <%= @profile.bio.present? ? @profile.bio : "No bio added yet." %>
+</p>
+
+<p>
+  <%= link_to 'Edit Profile', edit_profile_path(@profile), class: "btn btn-primary" %>
+</p>

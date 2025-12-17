@@ -1,4 +1,7 @@
 Rails.application.routes.draw do
+  resources :profiles
+  resources :recipes
+  resources :ingredients
   # get "auth/role_selection_signup"
   # get "auth/role_selection_login"
   devise_for :users
